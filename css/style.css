@@ -26,3 +26,26 @@ main {
 h1, h2 {
   color: var(--couleur-principale);
 }
+header {
+  background-color: var(--couleur-secondaire);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--couleur-principale);
+}
