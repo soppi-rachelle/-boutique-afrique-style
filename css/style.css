@@ -49,3 +49,16 @@ nav a {
 nav a:hover {
   color: var(--couleur-principale);
 }
+footer {
+  background-color: var(--couleur-secondaire);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 1rem;
+  }
+}
