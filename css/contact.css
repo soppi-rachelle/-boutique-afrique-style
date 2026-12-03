@@ -1,0 +1,86 @@
+/* contact.css - styles propres à la page Contact (Membre C) */
+main {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.contact-intro {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form {
+  background: #fff8f0;
+  border: 1px solid #e6d2b8;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.contact-form .champ {
+  margin-bottom: 1.2rem;
+}
+
+.contact-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #d9822b;
+  border-color: #d9822b;
+}
+
+.contact-form input.invalide,
+.contact-form textarea.invalide {
+  border-color: #c0392b;
+  background: #fdecea;
+}
+
+.contact-form .erreur {
+  color: #c0392b;
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0;
+  min-height: 1.1em;
+}
+
+.contact-form button {
+  background: #d9822b;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #b96a1d;
+}
+
+.contact-form .succes {
+  color: #1e8449;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+@media (max-width: 480px) {
+  .contact-form {
+    padding: 1rem;
+  }
+  .contact-form button {
+    width: 100%;
+  }
