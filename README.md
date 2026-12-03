@@ -1,4 +1,4 @@
-# -boutique-afrique-style
+# Boutique Afrique Style
 
 Site vitrine d'une boutique en ligne, realise en HTML, CSS et JavaScript
 dans le cadre du TP « Travailler en equipe avec Git et GitHub ».
